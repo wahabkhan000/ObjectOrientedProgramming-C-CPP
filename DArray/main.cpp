@@ -1,12 +1,24 @@
-#include<iostream>
-#include"DArray.h"
-
-int main(){
-    DArray darr1,darr2;
-    std::cout<<darr1.getsize()<<" "<<darr2.getsize()<<"\n";
-    for(int i{}; i<15; i++){
-        darr1.push_back(i*2);
-    }
-    std::cout<<darr1.getsize()<<" "<<darr1.getcapacity()<<"\n";
-    std::cout<<darr1<<"\n";
+#include <iostream>
+#include "DArray.h"
+#include "Fraction.h"
+#include "String.h"
+int main()
+{
+    DArray<Fraction<double>> s;
+    Fraction f1 = {12.34, 14.234};
+    Fraction f2 = {12.231, 15.131};
+    Fraction f3 = {12.234, 16.98};
+    DArray<String> S(10);
+    String s1 = "Abdul ";
+    String s2 = "Wahab ";
+    String s3 = "Akbar";
+    s.push_back(f1);
+    s.push_back(f2);
+    s.push_back(f3);
+    S.push_back(s1);
+    S.push_back(s2);
+    S.push_back(s3);
+    std::cout << s << std::endl;
+    ;
+    std::cout << S;
 }
